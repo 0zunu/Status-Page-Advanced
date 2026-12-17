@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 437,
-    "timeDay": 257,
+    "timeDay": 225,
     "timeWeek": 329,
-    "timeMonth": 375,
+    "timeMonth": 378,
     "timeYear": 437,
     "dailyMinutesDown": {}
   },
@@ -22,18 +22,20 @@
     "url": "https://elearningsmkn34jkt.sch.id",
     "icon": "https://elearningsmkn34jkt.sch.id/assets/img/icon/1768199336_77ecf7d1e9d071dc12aa.png",
     "slug": "smkn-34-jakarta-e-learning",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 2019,
-    "timeDay": 2728,
-    "timeWeek": 2071,
-    "timeMonth": 1947,
+    "timeDay": 1945,
+    "timeWeek": 2009,
+    "timeMonth": 1948,
     "timeYear": 2019,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-17": 0
+    }
   },
   {
     "name": "KIAT",
@@ -47,9 +49,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1456,
-    "timeDay": 1612,
-    "timeWeek": 1874,
-    "timeMonth": 1825,
+    "timeDay": 1642,
+    "timeWeek": 1890,
+    "timeMonth": 1828,
     "timeYear": 1456,
     "dailyMinutesDown": {}
   },
@@ -65,9 +67,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 476,
-    "timeDay": 321,
-    "timeWeek": 361,
-    "timeMonth": 426,
+    "timeDay": 457,
+    "timeWeek": 364,
+    "timeMonth": 431,
     "timeYear": 476,
     "dailyMinutesDown": {}
   }
