@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 437,
-    "timeDay": 225,
-    "timeWeek": 329,
-    "timeMonth": 378,
-    "timeYear": 437,
+    "time": 433,
+    "timeDay": 194,
+    "timeWeek": 310,
+    "timeMonth": 372,
+    "timeYear": 433,
     "dailyMinutesDown": {}
   },
   {
@@ -22,19 +22,20 @@
     "url": "https://elearningsmkn34jkt.sch.id",
     "icon": "https://elearningsmkn34jkt.sch.id/assets/img/icon/1768199336_77ecf7d1e9d071dc12aa.png",
     "slug": "smkn-34-jakarta-e-learning",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "up",
+    "uptime": "99.80%",
+    "uptimeDay": "88.64%",
+    "uptimeWeek": "98.38%",
+    "uptimeMonth": "99.63%",
+    "uptimeYear": "99.80%",
     "time": 2019,
-    "timeDay": 1945,
-    "timeWeek": 2009,
-    "timeMonth": 1948,
+    "timeDay": 1999,
+    "timeWeek": 2013,
+    "timeMonth": 1951,
     "timeYear": 2019,
     "dailyMinutesDown": {
-      "2026-12-17": 0
+      "2026-12-18": 118,
+      "2026-12-17": 45
     }
   },
   {
@@ -48,11 +49,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1456,
-    "timeDay": 1642,
-    "timeWeek": 1890,
-    "timeMonth": 1828,
-    "timeYear": 1456,
+    "time": 1461,
+    "timeDay": 1707,
+    "timeWeek": 1877,
+    "timeMonth": 1826,
+    "timeYear": 1461,
     "dailyMinutesDown": {}
   },
   {
@@ -66,11 +67,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 476,
-    "timeDay": 457,
-    "timeWeek": 364,
-    "timeMonth": 431,
-    "timeYear": 476,
+    "time": 474,
+    "timeDay": 405,
+    "timeWeek": 363,
+    "timeMonth": 429,
+    "timeYear": 474,
     "dailyMinutesDown": {}
   }
 ]
