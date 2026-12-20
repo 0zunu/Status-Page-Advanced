@@ -13,7 +13,7 @@
     "time": 431,
     "timeDay": 445,
     "timeWeek": 327,
-    "timeMonth": 375,
+    "timeMonth": 377,
     "timeYear": 431,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 2012,
     "timeDay": 1668,
     "timeWeek": 2019,
-    "timeMonth": 1939,
+    "timeMonth": 1946,
     "timeYear": 2012,
     "dailyMinutesDown": {
       "2026-12-18": 118,
@@ -43,7 +43,7 @@
     "url": "https://antamkiat.com",
     "icon": "https://antamkiat.com/favicon.ico",
     "slug": "kiat",
-    "status": "up",
+    "status": "down",
     "uptime": "99.62%",
     "uptimeDay": "88.41%",
     "uptimeWeek": "96.71%",
@@ -52,7 +52,7 @@
     "time": 1469,
     "timeDay": 1573,
     "timeWeek": 1650,
-    "timeMonth": 1813,
+    "timeMonth": 1797,
     "timeYear": 1469,
     "dailyMinutesDown": {
       "2026-12-19": 283,
@@ -73,7 +73,7 @@
     "time": 472,
     "timeDay": 443,
     "timeWeek": 395,
-    "timeMonth": 426,
+    "timeMonth": 425,
     "timeYear": 472,
     "dailyMinutesDown": {}
   }
