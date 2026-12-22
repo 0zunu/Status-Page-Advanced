@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 430,
     "timeDay": 301,
-    "timeWeek": 317,
+    "timeWeek": 309,
     "timeMonth": 373,
     "timeYear": 430,
     "dailyMinutesDown": {}
@@ -30,7 +30,7 @@
     "uptimeYear": "99.82%",
     "time": 2007,
     "timeDay": 1514,
-    "timeWeek": 2065,
+    "timeWeek": 2092,
     "timeMonth": 1939,
     "timeYear": 2007,
     "dailyMinutesDown": {
@@ -43,21 +43,22 @@
     "url": "https://antamkiat.com",
     "icon": "https://antamkiat.com/favicon.ico",
     "slug": "kiat",
-    "status": "up",
-    "uptime": "99.21%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "99.22%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "93.00%",
     "uptimeMonth": "98.39%",
-    "uptimeYear": "99.21%",
+    "uptimeYear": "99.22%",
     "time": 1488,
     "timeDay": 1489,
-    "timeWeek": 1739,
+    "timeWeek": 1749,
     "timeMonth": 1818,
     "timeYear": 1488,
     "dailyMinutesDown": {
       "2026-12-19": 283,
       "2026-12-18": 49,
-      "2026-12-20": 374
+      "2026-12-20": 374,
+      "2026-12-22": 0
     }
   },
   {
