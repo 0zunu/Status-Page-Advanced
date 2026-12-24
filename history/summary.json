@@ -13,7 +13,7 @@
     "time": 430,
     "timeDay": 323,
     "timeWeek": 356,
-    "timeMonth": 381,
+    "timeMonth": 378,
     "timeYear": 430,
     "dailyMinutesDown": {}
   },
@@ -22,21 +22,21 @@
     "url": "https://elearningsmkn34jkt.sch.id",
     "icon": "https://elearningsmkn34jkt.sch.id/assets/img/icon/1768199336_77ecf7d1e9d071dc12aa.png",
     "slug": "smkn-34-jakarta-e-learning",
-    "status": "down",
-    "uptime": "99.77%",
-    "uptimeDay": "96.38%",
-    "uptimeWeek": "97.86%",
-    "uptimeMonth": "99.51%",
-    "uptimeYear": "99.77%",
-    "time": 1998,
-    "timeDay": 0,
-    "timeWeek": 1763,
-    "timeMonth": 1928,
-    "timeYear": 1998,
+    "status": "up",
+    "uptime": "99.51%",
+    "uptimeDay": "79.97%",
+    "uptimeWeek": "95.52%",
+    "uptimeMonth": "98.97%",
+    "uptimeYear": "99.51%",
+    "time": 1988,
+    "timeDay": 1235,
+    "timeWeek": 1687,
+    "timeMonth": 1920,
+    "timeYear": 1988,
     "dailyMinutesDown": {
       "2026-12-18": 118,
       "2026-12-17": 45,
-      "2026-12-24": 52
+      "2026-12-24": 288
     }
   },
   {
@@ -44,22 +44,23 @@
     "url": "https://antamkiat.com",
     "icon": "https://antamkiat.com/favicon.ico",
     "slug": "kiat",
-    "status": "up",
-    "uptime": "98.93%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "90.22%",
+    "status": "down",
+    "uptime": "98.94%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "90.21%",
     "uptimeMonth": "97.75%",
-    "uptimeYear": "98.93%",
-    "time": 1485,
-    "timeDay": 1389,
-    "timeWeek": 1676,
-    "timeMonth": 1786,
-    "timeYear": 1485,
+    "uptimeYear": "98.94%",
+    "time": 1477,
+    "timeDay": 1135,
+    "timeWeek": 1603,
+    "timeMonth": 1764,
+    "timeYear": 1477,
     "dailyMinutesDown": {
       "2026-12-19": 283,
       "2026-12-18": 49,
       "2026-12-20": 374,
-      "2026-12-22": 281
+      "2026-12-22": 281,
+      "2026-12-24": 0
     }
   },
   {
@@ -76,7 +77,7 @@
     "time": 463,
     "timeDay": 318,
     "timeWeek": 360,
-    "timeMonth": 412,
+    "timeMonth": 406,
     "timeYear": 463,
     "dailyMinutesDown": {}
   }
