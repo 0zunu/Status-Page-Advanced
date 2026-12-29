@@ -22,19 +22,19 @@
     "url": "https://elearningsmkn34jkt.sch.id",
     "icon": "https://elearningsmkn34jkt.sch.id/assets/img/icon/1768199336_77ecf7d1e9d071dc12aa.png",
     "slug": "smkn-34-jakarta-e-learning",
-    "status": "down",
-    "uptime": "99.97%",
-    "uptimeDay": "97.83%",
-    "uptimeWeek": "99.69%",
-    "uptimeMonth": "99.93%",
-    "uptimeYear": "99.97%",
-    "time": 1993,
-    "timeDay": 0,
-    "timeWeek": 1880,
-    "timeMonth": 1980,
-    "timeYear": 1993,
+    "status": "up",
+    "uptime": "99.68%",
+    "uptimeDay": "78.02%",
+    "uptimeWeek": "96.86%",
+    "uptimeMonth": "99.28%",
+    "uptimeYear": "99.68%",
+    "time": 1988,
+    "timeDay": 1614,
+    "timeWeek": 1854,
+    "timeMonth": 1969,
+    "timeYear": 1988,
     "dailyMinutesDown": {
-      "2026-12-29": 31
+      "2026-12-29": 317
     }
   },
   {
